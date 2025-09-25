@@ -1,0 +1,33 @@
+/c/Users/HP/exam2
+HP
+Total Physical Memory:         16,190 MB
+Available Physical Memory:     7,553 MB
+Virtual Memory: Max Size:      24,286 MB
+Virtual Memory: Available:     14,133 MB
+Virtual Memory: In Use:        10,153 MB
+Filesystem            Size  Used Avail Use% Mounted on
+C:/Program Files/Git  182G  156G   26G  86% /
+D:                    294G  2.7G  292G   1% /d
+total 6
+-rw-r--r-- 1 HP 197121 1417 Sep 25 11:38 Readme.md
+-rw-r--r-- 1 HP 197121  378 Sep 25 11:39 script.log
+-rwxr-xr-x 1 HP 197121  339 Sep 25 11:39 script.sh
+#!/bin/bash
+
+# Print the present working directory
+pwd
+
+# Print the current user's name
+whoami
+
+# Print the amount of memory resources available
+systeminfo | findstr /C:"Total Physical Memory"
+
+# Print the amount of disk space available
+df -h
+
+# List all files in current directory
+ls -l
+
+# Print the contents of this script
+cat script.sh
